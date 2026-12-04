@@ -1,0 +1,6 @@
+{
+  "name": "INKBOOK",
+  "description": "Digital study notebook for reading, handwriting annotations, inserting blank study pages, and auto-saving directly into your PDFs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
